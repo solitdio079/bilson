@@ -84,18 +84,6 @@
       "credit": "Bilson",
       "creditUrl": "",
       "sample": false
-    },
-    {
-      "id": "2c6173a9-81b4-48ba-871a-bedab28b2b28",
-      "type": "photo",
-      "title": "original cropped",
-      "src": "/assets/uploads/8527b3abc44d72def6ff65414ad51f97.jpg",
-      "poster": "",
-      "caption": "",
-      "alt": "",
-      "credit": "",
-      "creditUrl": "",
-      "sample": false
     }
   ]
 }
