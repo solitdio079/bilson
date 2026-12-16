@@ -83,3 +83,28 @@ dialog button{position:absolute;top:-2.6rem;right:0;background:none;border:0;col
 .hero-video{position:absolute!important;inset:0;width:100%;height:100%;object-fit:cover;z-index:0!important}.frame h1{z-index:2}.frame{isolation:isolate}.hero-controls{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem}.hero-controls button,.carousel-controls button,.viewer-nav button,.close,footer button{color:var(--text);background:var(--panel);border:1px solid var(--line);padding:.65rem 1rem;font:500 .85rem var(--display);cursor:pointer;border-radius:999px;min-height:44px}.hero-controls button{color:white;background:#10222a}.gallery-section{margin-top:2rem}.carousel-heading{display:flex;align-items:center;justify-content:space-between;gap:1rem}.carousel-heading h3{font:800 1.25rem var(--display)}.carousel-controls{display:none}.media-carousel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}.project{min-width:0;border:0;padding:0;background:none;color:var(--text);text-align:left;cursor:pointer}.image-wrap{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:4px;background:var(--panel);border:1px solid var(--line)}.image-wrap img{width:100%;height:100%;object-fit:cover;transition:transform .3s}.project:hover img{transform:scale(1.04)}.view{position:absolute;bottom:.75rem;left:.75rem;background:#0c181dd9;color:white;padding:.4rem .7rem;border:1px solid #ffffff60;border-radius:999px;font:500 .75rem var(--display)}.image-num{position:absolute;top:.6rem;right:.7rem;color:white;font:500 .8rem var(--display)}.project-caption{padding:.8rem 0}.project-caption h3{font:800 1.15rem var(--display);margin:0 0 .3rem}.project-caption>span,.demo-note,.empty-gallery{color:var(--mute);font-size:.9rem}.chips{margin-top:1rem}.chips button{min-height:44px}.frame-label{display:none}.contact-pending{color:var(--mute)}footer .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;justify-content:space-between}dialog{aspect-ratio:auto;max-height:92dvh;overflow:auto;background:var(--ink);color:var(--text);padding:1rem;border:1px solid var(--line)}dialog .close{position:relative;top:auto;right:auto;display:block;margin:0 0 1rem auto}#viewer-media img{display:block;max-width:100%;max-height:65dvh;margin:auto}#viewer-media iframe,#viewer-media video{display:block;width:100%;aspect-ratio:16/9;border:0;max-height:65dvh}.viewer-caption{display:flex;justify-content:space-between;gap:1rem;padding-top:1rem}.viewer-caption h2{font-size:1.5rem;margin:.5rem 0}.viewer-nav{display:flex;align-items:center;gap:.75rem}.media-error{display:block;padding:1rem}button:disabled{opacity:.45;cursor:not-allowed}[hidden]{display:none!important}
 @media(max-width:900px){.media-carousel{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.media-carousel{grid-template-columns:1fr}.frame{min-height:430px}.viewer-caption{flex-direction:column}.hero-controls button{font-size:.75rem}.cta{margin-right:.3rem}header.top .wrap{gap:.4rem}nav{gap:.65rem}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Readable type and predictable media framing across screen sizes. */
+:root { --text: #f2f7f5; --mute: #d1dfda; }
+.hero-video { object-position: 50% 50%; display: block; }
+.frame::after { background: linear-gradient(0deg, #061015f2 0%, #061015b3 30%, #06101518 72%); }
+.frame h1 { text-wrap: balance; overflow-wrap: anywhere; text-shadow: 0 2px 20px #0009; }
+.rec, .tc { background: #071217d9; color: #fff; padding: .25rem .5rem; border-radius: 4px; }
+.lede, .countries p, .svc span, .demo-note, footer, .project-caption > span { color: var(--text); }
+nav a, .lang button, .chips button { color: var(--text); }
+.contact > .wrap > p { color: var(--text) !important; }
+.project-caption h3, .links a, .svc strong { overflow-wrap: anywhere; }
+@media (max-width: 760px) {
+  .hero { padding-top: 1.25rem; }
+  /* Keep the entire landscape frame visible instead of cropping it to a tall portrait. */
+  .frame { aspect-ratio: auto; min-height: 0; padding: 0; display: block; background: #0c181d; }
+  .hero-video { position: relative !important; inset: auto; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; object-position: center; background: #071217; }
+  .frame::after { display: none; }
+  .frame h1 { max-width: none; margin: 0; padding: 1.25rem; color: #fff; background: #10242c; font-size: clamp(2rem, 8vw, 3.5rem); line-height: 1.08; text-shadow: none; }
+  .rec, .tc { top: .65rem; font-size: .7rem; }
+  .rec { left: .65rem; }
+  .tc { right: .65rem; }
+  .lede { font-size: 1.15rem; line-height: 1.65; }
+  .svc li { align-items: baseline; }
+  .svc strong, .svc span { flex: 1; min-width: 0; }
+}
