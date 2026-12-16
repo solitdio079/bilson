@@ -53,3 +53,15 @@ Run `npm test` for auth, CSRF/origin, URL/provider validation, GitHub read/write
 Docs: https://docs.netlify.com/build/functions/environment-variables/ and https://docs.github.com/en/rest/repos/contents
 
 The hero uses the supplied WhatsApp film with its original audio. Sound starts automatically where browsers permit it; otherwise select **Enable sound**. Other portfolio videos start muted. The hero has independent sound and pause controls.
+
+## Client-friendly website manager (December 2026)
+
+Open `/admin/` and sign in with the existing account. On a phone or computer:
+
+1. **Add photos** uploads device images. **Add a film** accepts a full YouTube or Vimeo URL and fills YouTube covers automatically.
+2. Every card has **Edit**, **Delete**, **Move up**, and **Move down**. Edit opens one focused form; photo/cover replacement can upload directly from the device. Delete is confirmed and only affects the public portfolio after publishing.
+3. **Website text & contact** edits English/Turkish copy, section headings, service/location text, contact links and optional background video/cover links. Blank copy retains the reference wording; blank contact fields hide those links.
+4. **Done — keep changes** returns an item to the browser draft. The fixed **Publish changes** button saves all edits through the existing authenticated GitHub API. The live site updates after Netlify deploys; saving does not itself prove deployment succeeded.
+5. Backup and discard controls are under **Backup & restore saved version**. Unpublished changes are held in the current browser tab; publish or download a backup before leaving.
+
+The public design follows the supplied Bilson HTML reference and retains existing portfolio entries, original media, sample-image attribution, accessible dialogs and reduced-motion handling. Additional profile fields are optional, so older `content.json` files remain supported. Uploaded files remain in the repository if an entry is removed from the portfolio.

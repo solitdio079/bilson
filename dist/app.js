@@ -55,7 +55,7 @@ if(heroVideo&&heroToggle&&soundToggle){
    try{await heroVideo.play();}catch{/* The play button remains available. */}
   }sync();
  };
- heroVideo.muted=false;heroVideo.volume=1;
+ heroVideo.muted=true;heroVideo.volume=1;
  heroVideo.addEventListener('play',sync);heroVideo.addEventListener('pause',sync);heroVideo.addEventListener('volumechange',sync);
  heroToggle.addEventListener('click',()=>{if(heroVideo.paused)start();else heroVideo.pause();});
  soundToggle.addEventListener('click',()=>{

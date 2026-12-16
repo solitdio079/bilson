@@ -1,18 +1,70 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bilson — Film & Photography</title><meta name="description" content="Bilson — cinematography, photography and moving images."><link rel="icon" href="logo.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><script>
-try {
-  if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !sessionStorage.getItem('bilson-intro-seen')) {
-    document.documentElement.classList.add('intro-active');
-    sessionStorage.setItem('bilson-intro-seen', '1');
-    setTimeout(() => document.documentElement.classList.remove('intro-active'), 2600);
-  }
-} catch (_) { /* The portfolio remains usable when storage is unavailable. */ }
-</script></head>
-<body><div class="intro" aria-label="Bilson introduction"><div class="intro-center" aria-hidden="true"><div class="intro-wordmark">bilson<span>✳</span></div><div class="intro-rule"></div><p>STILLS. MOTION. FEELING.</p></div><button class="intro-skip" type="button">SKIP INTRO ↗</button><span class="intro-caption" aria-hidden="true">A DIFFERENT WAY OF SEEING</span></div><a class="skip" href="#work">Skip to work</a><header><a class="brand" href="#" aria-label="Bilson home">bilson<span class="aperture">✳</span></a><span class="discipline">CINEMATOGRAPHY<br>PHOTOGRAPHY & FILM</span><nav aria-label="Main navigation"><a href="#work">Work <sup id="work-count">03</sup></a><a href="#about">About</a><a href="#contact">Contact <span>↗</span></a></nav></header>
-<main><section class="hero" aria-label="Bilson cinematic showreel"><video class="hero-image hero-video" autoplay loop playsinline preload="metadata" poster="assets/hero-poster.jpg" aria-hidden="true"><source src="assets/hero.mp4" type="video/mp4"></video><div class="hero-top"><span>IN PURSUIT OF A FEELING.</span><span>STILLS / MOTION</span></div><div class="hero-bottom"><a class="round-link" href="#work" aria-label="Explore the work"><span>EXPLORE<br>THE WORK</span><b aria-hidden="true">↓</b></a></div><div class="frame-label">BILSON <span>—</span> FILM / MOTION</div><button class="hero-sound-toggle" aria-label="Mute background video" aria-pressed="true">SOUND ON ♫</button><button class="hero-video-toggle" aria-label="Pause background video">PAUSE VIDEO Ⅱ</button></section>
-<section id="work" class="work"><div class="section-heading"><span class="eyebrow">01 / VISUAL JOURNAL</span><h2>Stories, <em>in frames.</em></h2><span class="small">SELECTED PHOTOGRAPHS & FILMS<br>SCROLL TO DISCOVER ↓</span></div><p class="demo-note">The films below are work by Bilson. Photographs marked as samples illustrate the art direction.</p><div class="gallery-section"><div class="carousel-heading"><h3>Photography</h3><div class="carousel-controls"><button data-move="photos:-1" aria-label="Previous photographs">←</button><button data-move="photos:1" aria-label="Next photographs">→</button></div></div><div id="photos" class="media-carousel" aria-label="Photography carousel" tabindex="0"></div></div><div class="gallery-section"><div class="carousel-heading"><h3>Films & moving images</h3><div class="carousel-controls"><button data-move="videos:-1" aria-label="Previous videos">←</button><button data-move="videos:1" aria-label="Next videos">→</button></div></div><div id="videos" class="media-carousel" aria-label="Video carousel" tabindex="0"></div></div><p id="gallery-status" role="status"></p></section>
-<section id="about" class="about"><div class="eyebrow">02 / BEHIND THE LENS</div><div><h2>It starts with<br><em>looking closer.</em></h2><p>I’m Bilson. I work with still and moving images—cinematography, photography and videography. A face in the light. A place with a story. A moment worth staying with.</p><div class="services"><span>Cinematography</span><span>Photography</span><span>Videography</span></div></div><span class="about-symbol" aria-hidden="true">✳</span></section>
-<section class="contact" id="contact"><div class="eyebrow">03 / THE NEXT FRAME</div><h2>Have a story<br><em>in mind?</em></h2><div class="contact-bottom"><p>Let’s make something worth watching.</p><p class="contact-pending">Contact details coming soon.</p></div></section></main>
-<footer><a class="brand" href="#">bilson<span class="aperture">✳</span></a><span>FILM. PHOTOGRAPHY. FEELING.</span><button id="credits-open">Image credits</button><a href="/admin/">Admin</a><a href="#">BACK TO TOP ↑</a></footer>
-<dialog id="viewer" aria-labelledby="viewer-title"><button class="close" aria-label="Close image viewer">CLOSE ×</button><div id="viewer-media"></div><div class="viewer-caption"><div><span id="viewer-kind" class="eyebrow">VISUAL JOURNAL</span><h2 id="viewer-title"></h2><p id="viewer-description"></p><a id="image-credit" target="_blank" rel="noopener noreferrer"></a></div><div class="viewer-nav"><button id="previous" aria-label="Previous photograph">←</button><span id="position" aria-live="polite"></span><button id="next" aria-label="Next photograph">→</button></div></div></dialog>
-<dialog id="credits" aria-labelledby="credits-title"><button class="close" aria-label="Close credits">CLOSE ×</button><h2 id="credits-title">Image credits</h2><p>These sample images illustrate the design. They are not presented as work created by Bilson.</p><ul><li><a href="https://unsplash.com/photos/an-aerial-view-of-a-body-of-water-wQ00u_Un8Og" target="_blank" rel="noopener">Ivan Bandura — The open water</a></li><li><a href="https://unsplash.com/photos/a-city-street-at-night-in-the-rain-CrHhvF8qotQ" target="_blank" rel="noopener">Lerone Pieters — After hours</a></li><li><a href="https://unsplash.com/photos/black-and-white-abstract-painting-ifwDtr-5exg" target="_blank" rel="noopener">Annie Spratt — In the current</a></li></ul><p>Photographs sourced from Unsplash.</p></dialog><script src="motion.js"></script><script type="module" src="app.js"></script></body></html>
+<html lang="en" data-theme="dark"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bilson — Cinematographer & Filmmaker · Türkiye, Ethiopia, UAE</title>
+<meta name="description" content="Bilson is a cinematographer and filmmaker making commercials, documentaries, weddings, music videos and films across Türkiye, Ethiopia and the UAE.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="icon" href="logo.svg"><link rel="stylesheet" href="style.css"></head><body><a class="skip" href="#work">Skip to work</a>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top">bilson</a>
+  <nav>
+    <a class="hide" href="#work" data-i18n="nav_work">Work</a><span id="work-count" hidden></span>
+    <a class="hide" href="#about" data-i18n="nav_about">About</a>
+    <a href="#contact" data-i18n="nav_contact">Contact</a>
+    <div class="lang" role="group" aria-label="Language"><button data-lang="en" aria-pressed="true">EN</button><button data-lang="tr" aria-pressed="false">TR</button></div>
+  </nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <div class="frame"><video class="hero-image hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/hero-poster.jpg" aria-hidden="true"><source src="assets/hero.mp4" type="video/mp4"></video><span class="frame-label"></span>
+    <div class="rec"><i></i>REC</div>
+    <div class="tc" id="tc" aria-hidden="true">00:00:00:00</div>
+    <h1 data-i18n="h1">Films that feel like the place they were shot.</h1>
+  </div>
+  <div class="hero-controls"><button class="hero-video-toggle" type="button">Pause video</button><button class="hero-sound-toggle" type="button" aria-pressed="false">Enable sound</button></div><p class="lede" data-i18n="lede">I’m Bilson, a cinematographer and filmmaker. I make commercials, documentaries, weddings, music videos and films in Türkiye, Ethiopia and the UAE.</p>
+  <a class="cta" href="#work" data-i18n="cta_work">Watch the work</a><a class="cta ghost" href="#contact" data-i18n="cta_quote">Request a quote</a>
+</div></div>
+
+<section id="work"><div class="wrap">
+  <h2 data-i18n="h_work">Selected work</h2>
+  <div class="chips" id="chips" role="group" aria-label="Filter"></div>
+  <p class="demo-note">Photographs marked as samples illustrate the art direction; they are not presented as Bilson’s work.</p><div class="gallery-section" data-gallery="video"><div class="carousel-heading"><h3 data-i18n="films">Films & moving images</h3></div><div id="videos" class="media-carousel"></div></div><div class="gallery-section" data-gallery="photo"><div class="carousel-heading"><h3 data-i18n="photography">Photography</h3></div><div id="photos" class="media-carousel"></div></div><p id="gallery-status" role="status"></p>
+</div></section>
+
+<section><div class="wrap">
+  <h2 data-i18n="h_where">Where I shoot</h2>
+  <div class="countries">
+    <div><h3 data-i18n="c1">Türkiye</h3><p data-i18n="c1d">Istanbul to the Aegean coast: commercials, weddings and music videos.</p></div>
+    <div><h3 data-i18n="c2">Ethiopia</h3><p data-i18n="c2d">Documentary and story-driven work in cities, highlands and villages.</p></div>
+    <div><h3 data-i18n="c3">UAE</h3><p data-i18n="c3d">Brand films and event coverage, from desert light to skyline nights.</p></div>
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap about">
+  <div>
+    <h2 data-i18n="h_about">About</h2>
+    <p data-i18n="a1">I shoot with natural light first and add light only when the story needs it. Whether it is a brand film or a wedding, I plan the look with you before the camera rolls.</p>
+    <p data-i18n="a2">I work solo or lead a small crew, and I handle the edit and colour so the film you approve is the film you get.</p>
+  </div>
+  <ul class="svc">
+    <li><strong data-i18n="s1">Commercials</strong><span data-i18n="s1d">Brand and product films</span></li>
+    <li><strong data-i18n="s2">Documentaries</strong><span data-i18n="s2d">Stories on location</span></li>
+    <li><strong data-i18n="s3">Weddings</strong><span data-i18n="s3d">Cinematic wedding films</span></li>
+    <li><strong data-i18n="s4">Music videos</strong><span data-i18n="s4d">Concept to final cut</span></li>
+    <li><strong data-i18n="s5">Films</strong><span data-i18n="s5d">Short and narrative work</span></li>
+  </ul>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <h2 data-i18n="h_contact">Have a project in mind?</h2>
+  <p style="max-width:50ch;margin:0;color:var(--mute)" data-i18n="contact_p">Tell me what you’re making, where, and when. I reply within two working days.</p>
+  <div class="links" id="links"></div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© <span id="yr"></span> Bilson · <span data-i18n="foot">Cinematographer & filmmaker</span></span><button id="credits-open" type="button">Image credits</button><a href="/admin/">Manage website ↗</a><a href="#top">Back to top ↑</a></div></footer><dialog id="viewer" aria-labelledby="viewer-title"><button class="close" aria-label="Close image viewer">CLOSE ×</button><div id="viewer-media"></div><div class="viewer-caption"><div><span id="viewer-kind" class="eyebrow">VISUAL JOURNAL</span><h2 id="viewer-title"></h2><p id="viewer-description"></p><a id="image-credit" target="_blank" rel="noopener noreferrer"></a></div><div class="viewer-nav"><button id="previous" aria-label="Previous photograph">←</button><span id="position" aria-live="polite"></span><button id="next" aria-label="Next photograph">→</button></div></div></dialog>
+<dialog id="credits" aria-labelledby="credits-title"><button class="close" aria-label="Close credits">CLOSE ×</button><h2 id="credits-title">Image credits</h2><p>These sample images illustrate the design. They are not presented as work created by Bilson.</p><ul><li><a href="https://unsplash.com/photos/an-aerial-view-of-a-body-of-water-wQ00u_Un8Og" target="_blank" rel="noopener">Ivan Bandura — The open water</a></li><li><a href="https://unsplash.com/photos/a-city-street-at-night-in-the-rain-CrHhvF8qotQ" target="_blank" rel="noopener">Lerone Pieters — After hours</a></li><li><a href="https://unsplash.com/photos/black-and-white-abstract-painting-ifwDtr-5exg" target="_blank" rel="noopener">Annie Spratt — In the current</a></li></ul><p>Photographs sourced from Unsplash.</p></dialog><script type="module" src="app.js"></script><script type="module" src="site.js"></script></body></html>

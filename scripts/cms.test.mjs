@@ -23,3 +23,13 @@ test('configuration errors identify missing names without exposing secrets',asyn
  try{delete process.env.SESSION_SECRET;const response=await handler(request('GET'));assert.equal(response.status,503);const data=await response.json();assert.deepEqual(data.missing,['SESSION_SECRET']);assert.ok(!JSON.stringify(data).includes(process.env.ADMIN_PASSWORD_HASH));}
  finally{process.env.SESSION_SECRET=saved;}
 });
+
+test('website text and contact survive validation without allowing unsafe links',()=>{
+ const profile={h1:'My films',h1_tr:'Filmlerim',email:'hello@example.com',whatsapp:'905551234567',instagram:'https://instagram.com/bilson'};
+ const result=validateContent({version:1,items:[item],profile});
+ assert.equal(result.profile.h1,'My films');assert.equal(result.profile.h1_tr,'Filmlerim');assert.equal(result.profile.email,profile.email);
+ assert.throws(()=>validateContent({version:1,items:[],profile:{instagram:'javascript:alert(1)'}}));
+ assert.throws(()=>validateContent({version:1,items:[],profile:{email:'not-an-email'}}));
+ assert.throws(()=>validateContent({version:1,items:[],profile:{whatsapp:'+90 wrong'}}));
+ assert.equal(validateContent({version:1,items:[item]}).profile,undefined);
+});
